@@ -10,12 +10,12 @@ There are three sets of builds, one each for the supported architectures:
 Each of these images are based on our node v8 images for those architectures and are shown below. latest will be against the latest node image whilst the numbered version would be against that specific node version.
 
 ## Build status
-| | | Build Status ||
-| Image | Architecture | latest | 8.2.1 |
-| -------- | :---------------: | ---------------- | ------------- |
-| [area51/node-server](https://hub.docker.com/r/area51/node-server/) | amd64 | xxx | xxx |
-| [area51/amd64v8-node-server](https://hub.docker.com/r/area51/amd64v8-node-server/) | amd64 | xxx | xxx |
-| [area51/rpi-node-server](https://hub.docker.com/r/area51/rpi-node-server/) | amd64 | xxx | xxx |
+
+| Architecture | Image | latest | 8.2.1 |
+| ------------ | ----- | ------ | ----- |
+| amd64 | [area51/node-server](https://hub.docker.com/r/area51/node-server/) | xxx | xxx |
+| arm64v8 | [area51/amd64v8-node-server](https://hub.docker.com/r/area51/amd64v8-node-server/) | xxx | xxx |
+| arm32v6 Raspberry PI | [area51/rpi-node-server](https://hub.docker.com/r/area51/rpi-node-server/) | xxx | xxx |
 
 # Standalone
 
