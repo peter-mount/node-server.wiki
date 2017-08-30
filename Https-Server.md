@@ -1,6 +1,6 @@
 # https server configuration
 
-This is a standard http server with tls no encryption. It's very similar to http with the addition of defining the required certificates
+This is a standard http/1.0 or http/1.1 server with tls encryption. It's very similar to http with the addition of defining the required certificates
 
 To setup a https port, simply create a new yaml file inside /etc/server/server. We'll use https.yaml but you can call it anything you want as long as it ends with .yaml
 
