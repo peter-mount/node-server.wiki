@@ -10,6 +10,7 @@ To setup a http port, simply create a new yaml file inside /etc/server/server. W
 | port | numeric | yes | The port to listen to |
 | logging | boolean | no | If true then requests will be logged to the console |
 | debug | boolean | no | If true then additonal debugging will be written to the console |
+| static | string | no | If present then the absolute path to the directory holding static content |
 
 ## example http.yaml
 
