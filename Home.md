@@ -17,3 +17,11 @@ So, I've split out the common code into two projects, this being the first one w
    1. [[Handlers]]
       1. [[Reject Handler]]
       1. [[Status Handler]]
+
+## Build status
+
+| Image | Tag | Status | Description |
+| ----- | :-: | ------ | ----------- |
+| area51/node-server | latest | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=Public/node-server-amd64)](http://jenkins.area51.onl/job/Public/job/node-server-amd64/) | Docker image for amd64 / intel
+| area51/arm64v8-node-server | latest | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=Public/node-server-arm64v8)](http://jenkins.area51.onl/job/Public/job/node-server-arm64v8/) | Docker image for arm64v8
+| area51/rpi-node-server | latest | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=Public/node-server-rpi)](http://jenkins.area51.onl/job/Public/job/node-server-rpi/) | Docker image for the Raspberry Pi
