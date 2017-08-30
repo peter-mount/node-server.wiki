@@ -6,5 +6,5 @@ This project came about whilst writing the new microservices backing [area51.onl
 So, I've split out the common code into two projects, this being the first one which handles the underlying webserver.
 
 ## Contents
-1. Installing
-1. Configuring
+1. [[Installing|Installing]]
+1. [[Configuring|Configuring]]
