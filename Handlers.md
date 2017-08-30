@@ -40,12 +40,17 @@ The type field defines the type of handler being defined. The (incomplete) list 
 
 ## Handler method
 
-This is the standard http method the handler listens to. It's one of get, post, put & delete. The special all method will match all methods but is rarely used.
+This is the standard http method the handler listens to. It supports the following routing methods that correspond to HTTP methods: get, post, put, head, delete, options, trace, copy, lock, mkcol, move, purge, unlock, report, mkactivity, checkout, merge, m-search, notify, subscribe, unsubscribe, patch and search.
+
+There is a special routing method, all, which is not derived from any HTTP method. This method is used for loading middleware functions at a path for all request methods.
 
 ## Patterns
 
-Pattern is either a string or an array of strings defining the uri's the handler is to match.
-This can be a plain string like /status or a wildcard like /api/*
+Patterns, in combination with a request method, define the endpoints at which requests can be made. Route paths can be strings, string patterns, or regular expressions.
+
+The characters ?, +, *, and () are subsets of their regular expression counterparts. The hyphen (-) and the dot (.) are interpreted literally by string-based paths.
+
+If you need to use the dollar character ($) in a path string, enclose it escaped within ([ and ]). For example, the path string for requests at “/data/$book”, would be “/data/([\$])book”.
 
 ```yaml
     pattern: /status
@@ -57,6 +62,7 @@ This can be a plain string like /status or a wildcard like /api/*
       - /api/*
 ````
 
+Full details is listed in [[Express Routing|https://expressjs.com/en/guide/routing.html]]
 # Restricting handlers
 
 By default, handlers are available to all server's. If you want a handler to be available to a single server then you can simply put the server name in a restrict entry.
