@@ -18,6 +18,10 @@ This handler will respond to requests to /status and returns json describing the
           - /status
 ```
 
+# Common attributes
+
+All handlers have the following attributes. Any other attributes provided would be passed to the handler as necessary.
+
 | Field | Type | Required | Description |
 | ----- | ---- | -------- | ----------- |
 | type | string | yes | The handler type |
@@ -25,7 +29,7 @@ This handler will respond to requests to /status and returns json describing the
 | pattern | string or array | yes | The pattern(s) to match
 | restrict | string or array | no | If present the server names this handler is restricted to
 
-## types
+## Handler types
 
 The type field defines the type of handler being defined. The (incomplete) list of available handlers are:
 
@@ -33,6 +37,25 @@ The type field defines the type of handler being defined. The (incomplete) list 
 | ---- | -----------
 | reject | A simple handler that will reject a path with a 404 error code
 | status | Returns a json object containing the instance's current status
+
+## Handler method
+
+This is the standard http method the handler listens to. It's one of get, post, put & delete. The special all method will match all methods but is rarely used.
+
+## Patterns
+
+Pattern is either a string or an array of strings defining the uri's the handler is to match.
+This can be a plain string like /status or a wildcard like /api/*
+
+```yaml
+    pattern: /status
+````
+
+```yaml
+    pattern:
+      - /status
+      - /api/*
+````
 
 # Restricting handlers
 
