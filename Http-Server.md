@@ -16,7 +16,7 @@ To setup a http port, simply create a new yaml file inside /etc/server/server. W
 Here we will create a new http server that will listen to port 3000 and log requests to the console.
 
 ```yaml
-    # type of server, spdy for http/2
+    # type of server
     type: http
     # The port to listen on
     port: 3000
