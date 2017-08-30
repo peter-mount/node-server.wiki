@@ -35,8 +35,8 @@ The type field defines the type of handler being defined. The (incomplete) list 
 
 | Type | Description
 | ---- | -----------
-| reject | A simple handler that will reject a path with a 404 error code
-| status | Returns a json object containing the instance's current status
+| [[reject|Reject Handler]] | A simple handler that will reject a path with a 404 error code
+| [[status|Status Handler]] | Returns a json object containing the instance's current status
 
 ## Handler method
 
