@@ -12,3 +12,6 @@ So, I've split out the common code into two projects, this being the first one w
       1. [[http|Http Server]]
       1. [[https|Https Server]]
       1. [[h2|H2 Server]]
+   1. [[Handlers]]
+      1. [[Reject Handler]]
+      1. [[Status Handler]]
