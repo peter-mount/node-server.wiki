@@ -20,6 +20,11 @@ So, I've split out the common code into two projects, this being the first one w
 
 ## Build status
 
+First there's a dummy build which runs lint to check the code base is save, then builds the server to make certain it does build.
+[![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=Public/node-server)](http://jenkins.area51.onl/job/Public/job/node-server/)
+
+### Docker images
+
 | Image | Tag | Status | Description |
 | ----- | :-: | ------ | ----------- |
 | area51/node-server | latest | [![Build Status](http://jenkins.area51.onl/buildStatus/icon?job=Public/node-server-amd64)](http://jenkins.area51.onl/job/Public/job/node-server-amd64/) | Docker image for amd64 / intel
