@@ -17,7 +17,7 @@ To setup a h2 port, simply create a new yaml file inside /etc/server/server. We'
 | plain | boolean | no | If true the  server will ignore NPN and ALPN data and choose whether to use spdy or plain http by looking at first data packet. |
 | ssl | boolean | no | ssl - if false and options.plain is true, http.Server will be used as a base class for created server |
 | maxChunk | boolean | no | if set and non-falsy, limits number of bytes sent in one DATA chunk. Setting it to non-zero value is recommended if you care about interleaving of outgoing data from multiple different streams. (defaults to 8192) |
-| x-forwarded-for | no | Parse first incoming X_FORWARDED_FOR frame and put it to the headers of every request. **NOTE:** Use with care! This should not be used without some proxy that will *always* send X_FORWARDED_FOR |
+| x-forwarded-for | boolean | no | Parse first incoming X_FORWARDED_FOR frame and put it to the headers of every request. **NOTE:** Use with care! This should not be used without some proxy that will *always* send X_FORWARDED_FOR |
 | windowSize | numeric | no | The window size in bytes |
 | autoSpdy31 | boolean | no | if true - server will send 3.1 frames on 3.0 *plain* spdy |
 
