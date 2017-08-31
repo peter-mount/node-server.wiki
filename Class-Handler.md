@@ -42,6 +42,7 @@ class MyHandler {
     });
   }
 }
+export default MyHandler
 ```
 
 Next you need to compile it with babel (out of scope here but documented pretty well elsewhere).
@@ -49,6 +50,47 @@ Next you need to compile it with babel (out of scope here but documented pretty 
 Finally point the require: parameter to point to the compiled js file.
 
 Optionally you can create this class (or multiple ones which are related) into an npm module. I do this, deploying them to a private npm repo. 
+
+## Exporting multiple handlers from a single module
+
+This is possible & is usually done when two or more handlers are related, e.g. they work over the same dataset.
+
+First the handlers:
+
+```js
+export class Handler1 {
+  handle( req, resp, next ) {
+    // do something
+  }
+}
+
+export class Handler2 {
+  handle( req, resp, next ) {
+    // do something else
+  }
+}
+```
+
+Notice you now export the classes themselves? Next the yaml:
+
+```yaml
+-
+  type: class
+  require: npm-package-name
+  name: Handler1
+  method: get
+  pattern:
+    - /some/path
+-
+  type: class
+  require: npm-package-name
+  name: Handler2
+  method: get
+  pattern:
+    - /some/otherpath
+```
+
+Now each path will use the correct handler.
 
 ## example
 
@@ -61,3 +103,4 @@ pattern:
   - /test
 ```
 Now any request to /test returns the same output as the status handler.
+
